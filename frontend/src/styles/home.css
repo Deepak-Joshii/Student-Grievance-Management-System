@@ -1,0 +1,30 @@
+.home {
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  color: #004d99;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.buttons a {
+  text-decoration: none;
+  background: #004d99;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.buttons a:hover {
+  background: #003366;
+}

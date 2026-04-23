@@ -1,0 +1,51 @@
+.auth {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.auth h2 {
+  margin-bottom: 20px;
+  color: #004d99;
+  font-size: 1.8rem;
+}
+
+.auth input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.auth button {
+  width: 100%;
+  padding: 12px;
+  background: #004d99;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.auth button:hover {
+  background: #003366;
+}
+
+/* ✅ Optional: Differentiate Register button with a green accent */
+.auth.register button {
+  background: #28a745;
+}
+
+.auth.register button:hover {
+  background: #1e7e34;
+}
